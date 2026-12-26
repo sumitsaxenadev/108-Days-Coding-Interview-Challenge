@@ -1,323 +1,349 @@
-# DSA Challenge Progress Tracker
+# 108-Day DSA Progress Tracker
 
-**Repository:** `108-Days-DSA-Challenge`\
-**Languages:** JavaScript + TypeScript\
-**Difficulty:** Easy → Medium → Hard\
-**Daily target:** 4 questions\
-**Duration:** 108 days\
-**Target question attempts:** 432
+**Target:** 4 questions/day · **Total:** 432 question slots ·
+**Languages:** JavaScript + TypeScript
 
-## Overall progress
+## Phase checklist
 
--   [ ] Day 1--12: Programming Fundamentals
--   [ ] Day 13--27: Arrays
--   [ ] Day 28--37: Strings
--   [ ] Day 38--45: Hash Maps and Sets
--   [ ] Day 46--55: Two Pointers and Sliding Window
--   [ ] Day 56--65: Searching and Sorting
--   [ ] Day 66--73: Linked Lists
--   [ ] Day 74--82: Stacks and Queues
--   [ ] Day 83--94: Binary Trees and BST
--   [ ] Day 95--101: Heaps and Graphs
--   [ ] Day 102--108: Dynamic Programming and Greedy
+-   [ ] **Days 01--012: Programming Fundamentals** (12 days)
+-   [ ] **Days 13--027: Arrays** (15 days)
+-   [ ] **Days 28--037: Strings** (10 days)
+-   [ ] **Days 38--045: Hash Maps and Sets** (8 days)
+-   [ ] **Days 46--055: Two Pointers and Sliding Window** (10 days)
+-   [ ] **Days 56--065: Searching and Sorting** (10 days)
+-   [ ] **Days 66--073: Linked Lists** (8 days)
+-   [ ] **Days 74--082: Stacks and Queues** (9 days)
+-   [ ] **Days 83--094: Binary Trees and BST** (12 days)
+-   [ ] **Days 95--101: Heaps and Graphs** (7 days)
+-   [ ] **Days 102--108: Dynamic Programming and Greedy** (7 days)
 
-## Day-by-day tracker
+## Daily tracker
 
   ---------------------------------------------------------------------------------------
-     Day Topic              Q1       Q2       Q3       Q4       JS       TS     Revision
-  ------ --------------- -------- -------- -------- -------- -------- -------- ----------
-       1 Big O and        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         complexity                                                            
+     Day Topic                Q1       Q2       Q3       Q4       JS       TS     Review
+  ------ ----------------- -------- -------- -------- -------- -------- -------- --------
+      01 Time and Space     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Complexity                                                              
 
-       2 Number problems  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      02 Basic Number       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Problems                                                                
 
-       3 Prime numbers    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      03 Prime Numbers      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-       4 Number patterns  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      04 Number Patterns    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-       5 GCD and LCM      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      05 GCD and LCM        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-       6 Recursion        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         basics                                                                
+      06 Recursion Basics   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-       7 Recursion on     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         numbers                                                               
+      07 Recursion on       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Numbers                                                                 
 
-       8 Recursion on     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         arrays                                                                
+      08 Recursion on       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Arrays                                                                  
 
-       9 Recursion on     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         strings                                                               
+      09 Recursion on       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Strings                                                                 
 
-      10 Backtracking     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         basics                                                                
+      10 Backtracking       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Basics                                                                  
 
-      11 Subsets and      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         subsequences                                                          
+      11 Subsets and        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Subsequences                                                            
 
-      12 Foundation       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         assessment                                                            
+      12 Foundation         \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Assessment                                                              
 
-      13 Array            \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         fundamentals                                                          
+      13 Array              \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Fundamentals                                                            
 
-      14 Second largest   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         and smallest                                                          
+      14 Second Largest     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         and Smallest                                                            
 
-      15 Reverse and      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         rotate arrays                                                         
+      15 Reverse and        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Rotate Arrays                                                           
 
-      16 Remove           \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         duplicates                                                            
+      16 Remove Duplicates  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      17 Move zeros       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      17 Move Zeros and     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Rearrangement                                                           
 
-      18 Two Sum          \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      18 Two Sum Pattern    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      19 Three Sum        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      19 Three Sum and      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         K-Sum                                                                   
 
-      20 Kadane's         \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         algorithm                                                             
+      20 Kadane's           \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Algorithm                                                               
 
-      21 Stock problems   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      21 Stock Buy and      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Sell                                                                    
 
-      22 Product array    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      22 Product Array      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      23 Majority         \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         element                                                               
+      23 Majority Element   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      24 Missing and      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         duplicate                                                             
-         numbers                                                               
+      24 Missing and        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Duplicate Numbers                                                       
 
-      25 Merge arrays     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      25 Merge Arrays       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      26 Prefix sum       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      26 Prefix Sum         \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      27 Array            \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         assessment                                                            
+      27 Array Assessment   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      28 String           \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         fundamentals                                                          
+      28 String             \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Fundamentals                                                            
 
-      29 String reversal  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      29 String Reversal    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      30 Palindrome       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      30 Palindrome         \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Problems                                                                
 
-      31 Anagrams         \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      31 Anagram Problems   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      32 Character        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         frequency                                                             
+      32 Character          \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Frequency                                                               
 
-      33 Non-repeating    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         characters                                                            
+      33 Repeating and      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Unique Characters                                                       
 
-      34 Common prefix    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      34 Common Prefix and  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Suffix                                                                  
 
-      35 Substring        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         patterns                                                              
+      35 Substring and      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Sliding Window                                                          
 
-      36 String           \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         algorithms                                                            
+      36 String Algorithms  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      37 String           \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         assessment                                                            
+      37 String Assessment  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      38 HashMap basics   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      38 HashMap Basics     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      39 Frequency        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         patterns                                                              
+      39 Frequency          \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Patterns                                                                
 
-      40 HashMap Two Sum  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      40 HashMap Two Sum    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      41 Group Anagrams   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      41 Group Anagrams     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      42 Consecutive      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         sequence                                                              
+      42 Consecutive        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Sequence                                                                
 
-      43 Subarray         \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         hashing                                                               
+      43 Subarray Hashing   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      44 Set and Map      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         patterns                                                              
+      44 Set and Map        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Patterns                                                                
 
-      45 HashMap          \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         assessment                                                            
+      45 HashMap            \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Assessment                                                              
 
-      46 Two pointers     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      46 Two Pointer        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Fundamentals                                                            
 
-      47 Sorted array     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         patterns                                                              
+      47 Sorted Array Two   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Pointer Patterns                                                        
 
-      48 Container and    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         trapping                                                              
-         rainwater                                                             
+      48 Container and      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Trapping                                                                
+         Rainwater                                                               
 
-      49 Advanced two     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         pointers                                                              
+      49 Advanced Two       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Pointer Patterns                                                        
 
-      50 Sliding window   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         basics                                                                
+      50 Sliding Window     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Basics                                                                  
 
-      51 Fixed window     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      51 Fixed-Size         \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Sliding Window                                                          
 
-      52 Variable window  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      52 Variable-Size      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Sliding Window                                                          
 
-      53 Minimum window   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      53 Minimum Window     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Patterns                                                                
 
-      54 Advanced         \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         sliding window                                                        
+      54 Advanced Sliding   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Window                                                                  
 
-      55 Pattern          \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         assessment                                                            
+      55 Two Pointers and   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Sliding Window                                                          
+         Assessment                                                              
 
-      56 Searching        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      56 Searching          \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Fundamentals                                                            
 
-      57 Binary search    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         variations                                                            
+      57 Binary Search      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Variations                                                              
 
-      58 Binary search    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         on answers                                                            
+      58 Binary Search on   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Answers                                                                 
 
-      59 Rotated arrays   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      59 Rotated Sorted     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Arrays                                                                  
 
-      60 Advanced binary  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         search                                                                
+      60 Advanced Binary    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Search                                                                  
 
-      61 2D binary        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         search                                                                
+      61 Binary Search in   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         2D                                                                      
 
-      62 Merge sort       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      62 Merge Sort         \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      63 Quick sort       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      63 Quick Sort and     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Quickselect                                                             
 
-      64 Kth element      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      64 Kth Element and    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Selection                                                               
 
-      65 Searching        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         assessment                                                            
+      65 Searching and      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Sorting                                                                 
+         Assessment                                                              
 
-      66 Linked list      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         basics                                                                
+      66 Linked List        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Fundamentals                                                            
 
-      67 Reverse linked   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         list                                                                  
+      67 Reverse Linked     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         List                                                                    
 
-      68 Middle and       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         fast-slow                                                             
-         pointers                                                              
+      68 Middle and         \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Fast-Slow                                                               
+         Pointers                                                                
 
-      69 Cycle problems   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      69 Linked List Cycle  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Problems                                                                
 
-      70 Merge linked     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         lists                                                                 
+      70 Merge Linked       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Lists                                                                   
 
-      71 Delete and       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         remove                                                                
+      71 Delete and Remove  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Linked List Nodes                                                       
 
-      72 Advanced linked  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         list                                                                  
+      72 Advanced Linked    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         List                                                                    
 
-      73 Linked list      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         assessment                                                            
+      73 Linked List        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Assessment                                                              
 
-      74 Stack basics     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      74 Stack              \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Fundamentals                                                            
 
-      75 Parentheses      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      75 Parentheses and    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Expression                                                              
+         Problems                                                                
 
-      76 Min Stack        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      76 Min Stack and      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Stack Design                                                            
 
-      77 Next greater     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         element                                                               
+      77 Next Greater and   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Smaller Elements                                                        
 
-      78 Daily            \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         temperatures                                                          
+      78 Daily              \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Temperatures and                                                        
+         Histogram                                                               
 
-      79 Monotonic stack  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      79 Monotonic Stack    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      80 Queue            \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      80 Queue and Deque    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      81 Stack and queue  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         design                                                                
+      81 Stack and Queue    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Design                                                                  
 
-      82 Stack and queue  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         assessment                                                            
+      82 Stack and Queue    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Assessment                                                              
 
-      83 Tree basics      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      83 Binary Tree        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Fundamentals                                                            
 
-      84 Inorder          \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         traversal                                                             
+      84 Inorder Traversal  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      85 Preorder and     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         postorder                                                             
+      85 Preorder and       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Postorder                                                               
+         Traversal                                                               
 
-      86 Level order      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         traversal                                                             
+      86 Level Order        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Traversal                                                               
 
-      87 Tree depth       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      87 Tree Depth and     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Balance                                                                 
 
-      88 Tree path        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         problems                                                              
+      88 Binary Tree Path   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Problems                                                                
 
-      89 Tree validation  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      89 Binary Tree        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Validation                                                              
 
-      90 Lowest common    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         ancestor                                                              
+      90 Lowest Common      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Ancestor                                                                
 
-      91 BST              \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         fundamentals                                                          
+      91 BST Fundamentals   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      92 BST advanced     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      92 Advanced BST       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Problems                                                                
 
-      93 Tree             \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         construction                                                          
+      93 Tree Construction  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         and Serialization                                                       
 
-      94 Tree assessment  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      94 Tree Assessment    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      95 Heap basics      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      95 Heap Fundamentals  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-      96 Heap problems    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      96 Heap Interview     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Problems                                                                
 
-      97 Top K patterns   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      97 Top K and          \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Streaming                                                               
+         Patterns                                                                
 
-      98 Graph basics     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      98 Graph              \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Fundamentals                                                            
 
-      99 Graph traversal  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+      99 Graph Traversal    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         and Components                                                          
 
-     100 Islands and      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
-         grid                                                                  
+     100 Grid and Island    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Problems                                                                
 
-     101 Graph advanced   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+     101 Advanced Graph     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Fundamentals                                                            
 
-     102 DP fundamentals  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+     102 Dynamic            \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Programming                                                             
+         Fundamentals                                                            
 
-     103 1D DP            \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+     103 One-Dimensional    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Dynamic                                                                 
+         Programming                                                             
 
-     104 Coin change      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+     104 Coin Change and    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Unbounded                                                               
+         Knapsack                                                                
 
-     105 Subsequence DP   \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+     105 Subsequence        \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Dynamic                                                                 
+         Programming                                                             
 
-     106 Knapsack DP      \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+     106 Knapsack and       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Subset DP                                                               
 
-     107 Greedy           \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+     107 Greedy Algorithms  \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
 
-     108 Final mock       \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]     \[ \]
+     108 Final DSA Mock     \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]    \[ \]
+         Assessment                                                              
   ---------------------------------------------------------------------------------------
 
 ## Weekly review checklist
 
--   [ ] Review questions that took too long.
--   [ ] Re-solve mistakes without looking at notes.
+-   [ ] Re-solve questions that were difficult without viewing notes.
+-   [ ] Review time and space complexity.
 -   [ ] Explain at least two solutions aloud.
--   [ ] Record recurring patterns and edge cases.
--   [ ] Complete one timed mock or mixed set.
+-   [ ] Record repeated mistakes and patterns.
+-   [ ] Complete one timed mixed set.
 
 ## Revision schedule
 
-For each important problem, schedule revision: - \[ \] First review:
-next day - \[ \] Second review: after 3 days - \[ \] Third review: after
-7 days - \[ \] Fourth review: after 14 days
+For each important problem: - \[ \] Review after 1 day - \[ \] Review
+after 3 days - \[ \] Review after 7 days - \[ \] Review after 14 days
 
-## Notes
-
-Use this file as a manual GitHub checklist. Update it after each study
-session and commit the changes.
+Update this tracker as you complete each question and language
+implementation.

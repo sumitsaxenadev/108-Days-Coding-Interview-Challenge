@@ -1,127 +1,103 @@
-# 108 Days DSA Challenge
+# 108 Days DSA Challenge --- JavaScript + TypeScript
 
-A structured 108-day data structures and algorithms challenge using
-**JavaScript and TypeScript**, progressing from **Easy → Medium →
-Hard**.
+**108 days · 432 question slots · Easy → Medium → Hard · 4 questions per
+day**
 
-## Challenge goals
+A day-by-day Data Structures and Algorithms learning plan designed to
+build problem-solving ability and technical interview confidence.
 
--   Build strong problem-solving and pattern-recognition skills.
--   Solve four questions per day, with a gradual difficulty progression.
--   Implement solutions in JavaScript and TypeScript.
--   Explain brute-force and optimized approaches.
--   Analyze time and space complexity and test edge cases.
--   Maintain a revision log and prepare for senior-level technical
-    interviews.
+## Challenge settings
 
-## Daily workflow
+-   **Duration:** 108 days
+-   **Daily target:** 4 questions
+-   **Languages:** JavaScript and TypeScript
+-   **Difficulty progression:** Easy → Medium → Hard
+-   **Total target:** 432 question attempts
+-   **Method:** Understand → brute force → optimize → analyze → explain
+    → revise
 
-1.  Read the problem and identify constraints.
-2.  Spend 20--30 minutes attempting a solution independently.
-3.  Write a brute-force approach where relevant.
-4.  Implement and explain the optimized approach.
-5.  Add JavaScript and TypeScript implementations.
-6.  Record time complexity, space complexity, dry run, and edge cases.
-7.  Revisit difficult questions after 1, 3, 7, and 14 days.
+## How to use this repository
 
-## Daily target
+1.  Open the relevant `Day-XX-Topic` folder.
+2.  Read `README.md` for the day's learning objectives and concepts.
+3.  Attempt all four questions in `questions.md` before looking up
+    solutions.
+4.  Implement your answers in `solutions.js` and `solutions.ts`.
+5.  Record mistakes, edge cases, and revision dates in `revision.md`.
+6.  Update `PROGRESS.md` and commit your work.
 
-  Item                                        Target
-  ------------------------ -------------------------
-  Questions                                        4
-  Difficulty progression        Easy → Medium → Hard
-  Languages                  JavaScript + TypeScript
-  Duration                                  108 days
-  Target volume                432 question attempts
+## Daily problem-solving checklist
 
-The four-question target is a daily practice goal. Some days may use
-four variations of one pattern or a mix of new problems and revision.
+-   Understand the input, output, constraints, and edge cases.
+-   Explain a brute-force approach before optimizing where appropriate.
+-   Identify the underlying pattern.
+-   Implement a clean JavaScript solution.
+-   Add a type-safe TypeScript implementation.
+-   Dry-run with normal, boundary, duplicate, empty, and negative inputs
+    where relevant.
+-   State time and auxiliary-space complexity.
+-   Explain trade-offs clearly as if speaking to an interviewer.
 
-## Repository structure
-
-``` text
-108-Days-DSA-Challenge/
-├── README.md
-├── PROGRESS.md
-├── INTERVIEW-NOTES.md
-├── 01-Programming-Fundamentals/
-│   └── Day-01-Big-O/
-│       ├── README.md
-│       ├── questions.md
-│       ├── solutions.js
-│       └── solutions.ts
-├── 02-Arrays/
-├── 03-Strings/
-├── 04-HashMaps-Sets/
-├── 05-Two-Pointers-Sliding-Window/
-├── 06-Searching-Sorting/
-├── 07-Linked-Lists/
-├── 08-Stacks-Queues/
-├── 09-Binary-Trees-BST/
-├── 10-Heaps-Graphs/
-├── 11-Dynamic-Programming-Greedy/
-├── 12-Company-Interview-Questions/
-└── 13-Mock-Interviews/
-```
-
-## 108-day roadmap
+## Roadmap
 
   -----------------------------------------------------------------------
-  Days                                Phase
-  ----------------------------------- -----------------------------------
-  1--12                               Programming fundamentals,
-                                      complexity, recursion and
-                                      backtracking
+  Days                    Phase                   Topics
+  ----------------------- ----------------------- -----------------------
+  01--12                  Programming             Complexity, numbers,
+                          Fundamentals            recursion, backtracking
 
-  13--27                              Arrays
+  13--27                  Arrays                  Traversal, two sum,
+                                                  Kadane, prefix sum,
+                                                  rearrangement
 
-  28--37                              Strings
+  28--37                  Strings                 Palindrome, anagrams,
+                                                  substring, pattern
+                                                  matching
 
-  38--45                              Hash Maps and Sets
+  38--45                  Hash Maps and Sets      Frequency, grouping,
+                                                  prefix-sum hashing
 
-  46--55                              Two Pointers and Sliding Window
+  46--55                  Two Pointers and        Fixed/variable windows,
+                          Sliding Window          sorted-array patterns
 
-  56--65                              Searching and Sorting
+  56--65                  Searching and Sorting   Binary search, merge
+                                                  sort, quicksort,
+                                                  selection
 
-  66--73                              Linked Lists
+  66--73                  Linked Lists            Reversal, cycles,
+                                                  merge, pointer patterns
 
-  74--82                              Stacks and Queues
+  74--82                  Stacks and Queues       Monotonic stack, deque,
+                                                  design problems
 
-  83--94                              Binary Trees and BST
+  83--94                  Binary Trees and BST    Traversals, paths, LCA,
+                                                  construction
 
-  95--101                             Heaps and Graphs
+  95--101                 Heaps and Graphs        Priority queues, BFS,
+                                                  DFS, shortest paths
 
-  102--108                            Dynamic Programming and Greedy
+  102--108                Dynamic Programming and 1D DP, subsequences,
+                          Greedy                  knapsack, greedy
   -----------------------------------------------------------------------
 
-## Solution standard
+## Difficulty guidance
 
-For every question, document:
+The four questions each day should generally progress from foundational
+to more challenging. The exact difficulty can vary by topic; some days
+include a medium or hard extension rather than forcing an artificial
+label.
 
--   Problem statement and examples
--   Constraints and edge cases
--   Brute-force idea and complexity
--   Optimized idea and complexity
--   JavaScript implementation
--   TypeScript implementation
--   Dry run
--   Follow-up questions
--   Revision status
+## Suggested revision cadence
 
-## Suggested commit convention
+Revisit important or missed questions after **1, 3, 7, and 14 days**. A
+problem is interview-ready when you can solve it independently, explain
+the reasoning, and state complexity without relying on notes.
 
-``` text
-day-01: add complexity analysis and practice solutions
-day-02: solve number manipulation problems
-day-03: add prime number solutions
-```
+## Repository layout
 
-## Progress
+Every day is a top-level folder and contains: - `README.md` --- concepts
+and objectives - `questions.md` --- four named questions -
+`solutions.js` --- JavaScript workspace - `solutions.ts` --- TypeScript
+workspace - `revision.md` --- mistakes and spaced-revision log
 
-Track completion in [PROGRESS.md](./PROGRESS.md).
-
-## Important
-
-Do not copy a solution before attempting the problem. The objective is
-to learn how to recognize patterns, justify trade-offs, and communicate
-a clear solution in an interview.
+See [PROGRESS.md](./PROGRESS.md) for the 108-day checklist.
